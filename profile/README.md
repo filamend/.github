@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/filamend/filamend/main/brand/logo/filamend-dark.svg">
-    <img src="https://raw.githubusercontent.com/filamend/filamend/main/brand/logo/filamend-light.svg" alt="Filamend" width="360">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/filamend/filamend/main/brand/lockup-dark.svg">
+    <img src="https://raw.githubusercontent.com/filamend/filamend/main/brand/lockup-light.svg" alt="Filamend" width="360">
   </picture>
 </p>
 
