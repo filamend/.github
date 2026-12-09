@@ -1,4 +1,3 @@
 {
-  "$schema": "https://cedarloom.github.io/cedarloom/schema/cedarloom.json",
-  "readyLabel": "cl:ready-for-agent"
+  "$schema": "https://cedarloom.github.io/cedarloom/schema/cedarloom.json"
 }
