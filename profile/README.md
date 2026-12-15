@@ -21,4 +21,4 @@ Read the [contributing guide](https://github.com/filamend/.github/blob/main/CONT
 
 ## Maintainer
 
-[eikelandin](https://github.com/eikelandin) of [PiMetry](https://pimetry.de/) maintains Filamend, and also [CedarLoom](https://github.com/CedarLoom), [RangeFoundry](https://github.com/RangeFoundry) and [LandinHaus](https://github.com/LandinHaus).
+[Eike Landin](https://github.com/eikelandin) maintains Filamend, and also [CedarLoom](https://github.com/CedarLoom), [RangeFoundry](https://github.com/RangeFoundry) and [LandinHaus](https://github.com/LandinHaus).
